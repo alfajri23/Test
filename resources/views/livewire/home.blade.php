@@ -2,7 +2,7 @@
     <div class="row container">
         <div class="col-5">
             <div class="">
-                <button type="button" wire:click="create" class="btn btn-primary">Primary</button>
+                <button type="button" wire:click="create" class="btn btn-primary">Buat Menu</button>
                 <table class="table table-striped">
                  <thead>
                      <th>Nama</th>
